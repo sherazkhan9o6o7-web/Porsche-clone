@@ -1,0 +1,78 @@
+.container_modify{
+    width : 100%;
+}
+.modifymain{
+    width: 95%;
+    margin: auto;
+}
+.detailsmain{
+    display: flex;
+    flex-direction: row;
+}
+.detailsmain .innerdetails{
+    width: 33.33%;
+}
+.modifyleft{
+    width : 75%;
+    text-align:center;
+}
+.breadcrumb{
+    background-color: lightgrey;
+    font-size: 25px;
+    font-weight: bold;
+}
+.breadcrumb p{
+    margin-left: 2.5%;
+    padding: 1%;
+}
+.buttonsdiv{
+    width: 95%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: auto;
+}
+.sav{
+    background-color: rgb(49,54,57);
+    color: white;
+    font-size: 15px;
+    padding: 1%;
+    margin-bottom: 2%;
+}
+.back{
+    background-color: rgb(49,54,57);
+    color: white;
+    font-size: 15px;
+    padding: 1%;
+    margin-bottom: 2%;
+}
+.modifyright{
+    width: 25%;
+    border-left: 1px solid lightgray;
+    padding: 2%;
+}
+@media only screen and (max-width: 900px) {
+    .modifymain {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .detailsmain .innerdetails{
+        width: 100%;
+    }
+    .detailsmain{
+        display: flex;
+        flex-direction: column;
+    }
+    .modifyleft{
+        width:100%;
+    }
+    .modifyright{
+        text-align: center;
+        width: 100%;
+        padding: 0%;
+    }
+    .shopend{
+        width: 100%;
+    }
+  }
